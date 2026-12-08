@@ -4,7 +4,7 @@ title: Rook Privacy Policy
 
 # Rook Privacy Policy
 
-Last updated: December 4, 2026
+Last updated: December 8, 2026
 
 Rook saves videos and posts you share to it from TikTok, YouTube and Instagram. It breaks them down with AI and brings them back to you later. This page explains what data Rook uses, who processes it, and the choices you have.
 
@@ -28,6 +28,7 @@ We do not collect your contacts, photos or browsing history, and we never store 
 - To sign you in and keep your saves synced across devices.
 - To create breakdowns, key points, timestamps and recipe or workout cards for each save.
 - To answer your Ask questions about your own saves, and to search your saves.
+- To test and improve Ask: when "Help improve Rook" is on, we may keep the wording of Ask questions that Ask struggled with (for example, ones it couldn't answer or that you had to reword), with names, handles and links removed and nothing that says who asked. We use them only to check that Ask answers better. You can turn this off any time in Account under "Help improve Rook".
 - To send the reminders you choose, and the notifications you leave on in Account under Notifications (at most one a day).
 - To provide Rook Pro and check your subscription.
 
